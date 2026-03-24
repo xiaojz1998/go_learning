@@ -1,0 +1,15 @@
+go 1.26.0
+
+use (
+	./shared/kit
+	./lessons/01-basics
+	./lessons/02-packages
+	./lessons/03-errors-testing
+	./lessons/04-concurrency
+	./lessons/05-io-json
+	./lessons/06-http
+	./lessons/07-storage
+	./lessons/08-tooling
+	./projects/task-api
+)
+
